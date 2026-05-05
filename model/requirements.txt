@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+nltk
+flask
+flask-cors
+requests
+transformers
+torch
+xgboost
+lightgbm
+catboost
